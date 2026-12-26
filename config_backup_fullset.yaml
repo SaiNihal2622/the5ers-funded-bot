@@ -1,0 +1,48 @@
+account:
+  starting_capital: 5000
+  leverage: 50
+  symbols:
+  - USDCAD=X
+  - EURGBP=X
+  - AUDUSD=X
+  - EURAUD=X
+  - USDJPY=X
+  - GBPAUD=X
+  - ES=F
+  - YM=F
+  - XRPUSDT
+  - EURUSD=X
+  - GBPUSD=X
+  - NQ=F
+challenge:
+  fee: 12
+  profit_share: 0.7
+  firm: Dolvero Instant Funded $5K
+  instrument: forex+metals+energy
+prop_rules:
+  profit_target_pct: 0.0
+  daily_loss_pct: 3.0
+  max_drawdown_pct: 5.0
+  max_daily_trades: 10
+  min_profitable_days: 10
+  min_profitable_day_pct: 0.5
+  max_consistency_day_pct: 15.0
+  max_open_positions: 5
+strategy:
+  ema_fast: 20
+  ema_slow: 50
+  rsi_period: 14
+  atr_period: 14
+  atr_stop_mult: 2.0
+  take_profit_rr: 1.5
+  risk_per_trade_pct: 0.4
+  type: meanrev
+execution:
+  paper: true
+  slippage_bps: 10
+  poll_seconds: 60
+  interval: 1h
+  bars: 200
+  weekend_flat: true
+  news_blackout_min: 30
+  inactivity_days: 6

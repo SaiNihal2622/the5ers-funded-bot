@@ -1,0 +1,37 @@
+{
+  "ts": "2026-11-02T17:43:12.247361+00:00",
+  "overall": "NOT-READY",
+  "n_fail": 1,
+  "n_warn": 0,
+  "checks": {
+    "bot_alive": {
+      "status": "ok",
+      "detail": "bot running (1 process)"
+    },
+    "data_fresh": {
+      "status": "FAIL",
+      "detail": "prop_state stale 438391s (> 600s) - data feed or loop stalled"
+    },
+    "edge_gate": {
+      "status": "ok",
+      "detail": "9 symbols configured through best-of-best gate"
+    },
+    "no_breach": {
+      "status": "ok",
+      "detail": "not breached, not passed (eq=$5026)"
+    },
+    "guards_on": {
+      "status": "ok",
+      "detail": "Dolvero guards enabled (weekend/news/inactivity)"
+    },
+    "single_book": {
+      "status": "ok",
+      "detail": "open_trades=(0), prop_state parses"
+    },
+    "brain_wired": {
+      "status": "ok",
+      "detail": "brain(decide)+survival+guards all wired"
+    }
+  },
+  "note": "READY = safe to trade. NOT-READY = hold; a check failed pre-open."
+}

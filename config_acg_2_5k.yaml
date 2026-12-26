@@ -1,0 +1,56 @@
+account:
+  starting_capital: 2500
+  leverage: 30
+  symbols:
+  - EURUSD=X
+  - GBPUSD=X
+  - AUDUSD=X
+  - EURAUD=X
+  - GC=F                # Gold
+  - NQ=F                # Nasdaq
+
+challenge:
+  fee: 4.97
+  profit_share: 0.9
+  firm: Alpha Capital Group - Alpha Direct $2.5K (2K5DEAL)
+  instrument: forex+indices+metals
+
+prop_rules:
+  profit_target_pct: 0.0        # Alpha Direct: no target
+  daily_loss_pct: 3.0           # ACG Alpha Direct: 3% max daily loss
+  max_drawdown_pct: 5.0         # ACG Alpha Direct: 5% trailing max loss
+  drawdown_trailing: true
+  max_daily_trades: 10
+  min_profitable_days: 3
+  max_consistency_day_pct: 40.0 # ACG best-day consistency rule guard
+  max_open_positions: 5
+  max_risk_at_any_time_pct: 2.0
+
+strategy:
+  ema_fast: 20
+  ema_slow: 50
+  rsi_period: 14
+  atr_period: 14
+  atr_stop_mult: 2.0
+  take_profit_rr: 1.5
+  risk_per_trade_pct: 0.4       # ~$10 risk per trade on $2,500
+  type: meanrev
+  rsi_oversold: 25
+  rsi_overbought: 75
+
+execution:
+  paper: true                   # stays paper until MT5 credentials are set & tested
+  slippage_bps: 10
+  poll_seconds: 60
+  interval: 1h
+  bars: 200
+  weekend_flat: true            # close before weekend gap
+  news_blackout_min: 15
+  inactivity_days: 7
+  broker: metatrader5
+  mt5:
+    login: ""                   # fill from ACG dashboard
+    password: ""                # fill from ACG dashboard
+    server: ""                  # fill from ACG dashboard (e.g. AlphaCapital-Server)
+    account_number: ""
+    ea_addon: true

@@ -1,0 +1,17 @@
+[Unit]
+Description=Jarvis Market Intelligence Cortex (market brief -> bot decide)
+After=network-online.target omniroute.service
+Wants=omniroute.service
+
+[Service]
+Type=simple
+WorkingDirectory=/root/jarvis-bots/the5ers-funded-bot
+ExecStart=/root/jarvis-bots/the5ers-funded-bot/.venv/bin/python /root/jarvis-bots/the5ers-funded-bot/market_cortex.py
+Environment=NOUS_API_KEY=O_wByqyM1vHNrPRCKKNTsykh6MTW3Let
+Environment=OMNIROUTE_BASE_URL=http://127.0.0.1:20128/v1
+Environment=INTEL_REFRESH=3600
+Restart=always
+RestartSec=20
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,56 @@
+account:
+  starting_capital: 2000
+  leverage: 30          # FTM: forex 1:30, indices 1:10, metals 1:10, crypto 1:1
+  symbols:
+  - EURUSD=X
+  - GBPUSD=X
+  - AUDUSD=X
+  - EURAUD=X
+  - GC=F                # gold, 1:10
+  - NQ=F                # Nasdaq, 1:10
+challenge:
+  fee: 41.99
+  profit_share: 0.8
+  firm: FundedNext Stellar Instant $2K (code NOVINS)
+  instrument: forex+indices+metals
+prop_rules:
+  profit_target_pct: 0.0    # INSTANT - no target to unlock
+  daily_loss_pct: 0.0       # Stellar Instant: NO daily loss limit
+  max_drawdown_pct: 6.0     # Stellar Instant: 6% TRAILING max loss
+  drawdown_trailing: true
+  max_daily_trades: 10
+  min_profitable_days: 0    # no minimum trading days
+  max_consistency_day_pct: 0.0   # NO consistency rule
+  max_open_positions: 5
+  max_risk_at_any_time_pct: 3.0  # Stellar rule: 3% max risk at any time
+  payout_on_demand_pct: 5.0     # withdraw at +5% on-demand
+  news_profit_factor: 0.40      # news-day profit counts 40%
+strategy:
+  ema_fast: 20
+  ema_slow: 50
+  rsi_period: 14
+  atr_period: 14
+  atr_stop_mult: 2.0        # proven-best (PF 2.28 backtest)
+  take_profit_rr: 1.5       # proven-best
+  risk_per_trade_pct: 0.4
+  type: meanrev
+  rsi_oversold: 25
+  rsi_overbought: 75
+execution:
+  paper: true               # stays paper until go-live policy met
+  slippage_bps: 10
+  poll_seconds: 60
+  interval: 1h
+  bars: 200
+  # FundedNext has NO weekend flat, NO news blackout, NO inactivity rule that
+  # differs from normal (must trade once per ~7 days on funded). Bot runs 24/7.
+  weekend_flat: false
+  news_blackout_min: 0
+  inactivity_days: 6
+  broker: metatrader5       # MT5 bridge (VPS & EA add-on), NOT an MCP/REST API
+  mt5:
+    login: ""               # fill from account
+    password: ""            # fill from account
+    server: ""              # fill from account
+    account_number: ""
+    ea_addon: true

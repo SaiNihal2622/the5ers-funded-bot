@@ -1,0 +1,8 @@
+
+=== PRE-FLIGHT: validating strategy vs challenge ===
+  XAUUSD: 21 trades | WR=33.3% | PF=0.75 | P(pass)=44.1% | EV=$278.52 | PASSABLE
+
+[prop-bot] PAPER mode — forward-testing on live data. No real fee spent.
+
+=== LIVE (paper) ['XAUUSD'] | equity=$10,000 | lev=20.0x ===
+[open] XAUUSD SHORT qty=1.4124 entry=4067.80005 stop=4103.20013 target=4014.69993 | ema_f<4125 rsi=17

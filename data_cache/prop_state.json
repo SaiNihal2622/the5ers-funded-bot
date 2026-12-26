@@ -1,0 +1,12 @@
+{
+  "starting_capital": 5000,
+  "equity": 5023.475383234388,
+  "peak_equity": 5067.630582241791,
+  "day": "2026-11-06",
+  "day_start_equity": 5067.630582241791,
+  "trades_today": 2,
+  "daily_pnl": -44.155199007403155,
+  "breached": false,
+  "breach_reason": "",
+  "passed": false
+}

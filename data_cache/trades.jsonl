@@ -1,0 +1,17 @@
+{"ts": 1792734491.0006425, "symbol": "HG=F", "action": "LONG", "qty": 300.00028610256777, "pnl": 16.08, "reason": "target", "equity": 10016.08}
+{"ts": 1792757730.3518507, "symbol": "USDCAD=X", "action": "LONG", "qty": 12418.310934842313, "pnl": -41.44, "reason": "stop", "equity": 9974.64}
+{"ts": 1792760050.3533206, "symbol": "USDCAD=X", "action": "LONG", "qty": 8625.29338873217, "pnl": -32.02, "reason": "stop", "equity": 9942.62}
+{"ts": 1792763456.915991, "symbol": "CL=F", "action": "LONG", "qty": 36.66015147853332, "pnl": 56.41, "reason": "target", "equity": 9999.03}
+{"ts": 1792774403.0907068, "symbol": "USDCAD=X", "action": "LONG", "qty": 4632.128238492223, "pnl": 11.43, "reason": "target", "equity": 10010.46}
+{"ts": 1793007709.7126276, "symbol": "EURGBP=X", "action": "LONG", "qty": 12433.619751412896, "pnl": 4.57, "reason": "target", "equity": 5004.57}
+{"ts": 1793021199.4001396, "symbol": "USDCAD=X", "action": "SHORT", "qty": 4545.36880645892, "pnl": -16.37, "reason": "stop", "equity": 4988.2}
+{"ts": 1793095563.8310547, "symbol": "HG=F", "action": "LONG", "qty": 219.6068711157011, "pnl": 13.53, "reason": "target", "equity": 5001.73}
+{"ts": 1793158803.6339068, "symbol": "USDCAD=X", "action": "LONG", "qty": 3230.098589538461, "pnl": 10.44, "reason": "target", "equity": 5012.17}
+{"ts": 1793203001.521441, "symbol": "CL=F", "action": "LONG", "qty": 6.702006575552155, "pnl": 14.29, "reason": "target", "equity": 5026.46}
+{"ts": 1793699047.3828168, "symbol": "USDJPY=X", "action": "LONG", "qty": 107.43590642226516, "pnl": 13.2, "reason": "target", "equity": 5039.65}
+{"ts": 1793707854.786168, "symbol": "YM=F", "action": "LONG", "qty": 0.12828212311225085, "pnl": -26.8, "reason": "stop", "equity": 5012.85}
+{"ts": 1793713170.8736167, "symbol": "YM=F", "action": "LONG", "qty": 0.07023844529105089, "pnl": 14.42, "reason": "target", "equity": 5027.27}
+{"ts": 1793718354.3507948, "symbol": "USDJPY=X", "action": "LONG", "qty": 96.71920663403208, "pnl": 14.94, "reason": "target", "equity": 5042.21}
+{"ts": 1793721225.0031292, "symbol": "ES=F", "action": "LONG", "qty": 0.6269076842693471, "pnl": 25.42, "reason": "target", "equity": 5067.63}
+{"ts": 1793971820.9561083, "symbol": "USDCAD=X", "action": "SHORT", "qty": 4452.679411980498, "pnl": -18.43, "reason": "stop", "equity": 5049.2}
+{"ts": 1793976215.2366674, "symbol": "EURAUD=X", "action": "LONG", "qty": 3358.4078268801245, "pnl": -25.73, "reason": "stop", "equity": 5023.48}

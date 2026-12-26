@@ -1,0 +1,22 @@
+[Unit]
+Description=Jarvis n8n workflow automation (24/7 VPS)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/root/n8n-data
+Environment=N8N_HOST=jarvis-vps
+Environment=N8N_PORT=5678
+Environment=N8N_PROTOCOL=http
+Environment=N8N_SECURE_COOKIE=false
+Environment=WEBHOOK_URL=http://127.0.0.1:5678/
+Environment=GENERIC_TIMEZONE=Asia/Kolkata
+Environment=N8N_USER_MANAGEMENT_DISABLED=false
+ExecStart=/usr/bin/n8n
+Restart=always
+RestartSec=15
+
+[Install]
+WantedBy=multi-user.target

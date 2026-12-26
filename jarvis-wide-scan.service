@@ -1,0 +1,17 @@
+[Unit]
+Description=Jarvis wide all-symbol strategy hunt (finds net-positive edge for fundbrain)
+After=network-online.target omniroute.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/root/jarvis-bots/fundbrain
+ExecStart=/root/jarvis-bots/fundbrain/.venv/bin/python /root/jarvis-bots/fundbrain/wide_driver.py
+Environment=HOME=/root
+Environment=PATH=/usr/bin:/bin:/usr/local/bin
+Restart=on-failure
+RestartSec=30
+
+[Install]
+WantedBy=multi-user.target

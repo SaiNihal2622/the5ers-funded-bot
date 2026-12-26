@@ -1,0 +1,22 @@
+
+=== PRE-FLIGHT: validating strategy vs challenge ===
+  USDCAD=X: 7 trades | WR=42.9% | PF=1.12 | net=$9.58 | PASSABLE
+  EURGBP=X: 8 trades | WR=50.0% | PF=1.49 | net=$39.64 | PASSABLE
+  AUDUSD=X: 23 trades | WR=56.5% | PF=1.95 | net=$192.03 | PASSABLE
+  EURAUD=X: 8 trades | WR=62.5% | PF=2.5 | net=$90.24 | PASSABLE
+  USDJPY=X: 17 trades | WR=64.7% | PF=2.75 | net=$213.19 | PASSABLE
+  GBPAUD=X: 8 trades | WR=50.0% | PF=1.5 | net=$39.64 | PASSABLE
+  ES=F: 6 trades | WR=50.0% | PF=1.49 | net=$29.7 | PASSABLE
+  YM=F: 17 trades | WR=35.3% | PF=0.81 | net=$-40.81 | skip
+  XRPUSDT: 6 trades | WR=66.7% | PF=2.99 | net=$80.2 | PASSABLE
+
+[prop-bot] PAPER mode — forward-testing on live data. No real fee spent.
+[prop-bot] trading 8 passable symbols: ['USDCAD=X', 'EURGBP=X', 'AUDUSD=X', 'EURAUD=X', 'USDJPY=X', 'GBPAUD=X', 'ES=F', 'XRPUSDT']
+
+=== LIVE (paper) ['USDCAD=X', 'EURGBP=X', 'AUDUSD=X', 'EURAUD=X', 'USDJPY=X', 'GBPAUD=X', 'ES=F', 'XRPUSDT'] | equity=$5,023 | lev=50.0x ===
+[kronos] Kronos-mini loaded (CPU)
+[open] AUDUSD=X LONG qty=15774.0024 conf=0.7 entry=0.69262 stop=0.69134 target=0.69453 | rsi=19 oversold
+[open] GBPAUD=X SHORT qty=3207.6964 conf=0.49 entry=1.94331 stop=1.94707 target=1.93767 | rsi=86 overbought
+  [loop] ERR <urlopen error [Errno 11001] getaddrinfo failed>
+  [loop] ERR <urlopen error [Errno 11001] getaddrinfo failed>
+  [loop] ERR <urlopen error [Errno 11001] getaddrinfo failed>

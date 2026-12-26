@@ -1,0 +1,37 @@
+account:
+  starting_capital: 2500
+  leverage: 100
+  symbols:
+  - HG=F
+  - SI=F
+  - USDCAD=X
+  - CL=F
+challenge:
+  fee: 22
+  profit_share: 0.8
+  firm: The5ers High Stakes Classic 2-Step
+  instrument: ALL non-crypto (forex+metals+indices+energy)
+prop_rules:
+  profit_target_pct: 8.0
+  phase1_target_pct: 8.0
+  phase2_target_pct: 5.0
+  daily_loss_pct: 5.0
+  max_drawdown_pct: 10.0
+  max_daily_trades: 10
+  min_profitable_days: 3
+  min_profitable_day_pct: 0.5
+strategy:
+  ema_fast: 20
+  ema_slow: 50
+  rsi_period: 14
+  atr_period: 14
+  atr_stop_mult: 2.0
+  take_profit_rr: 1.5
+  risk_per_trade_pct: 0.2
+  type: meanrev
+execution:
+  paper: true
+  slippage_bps: 10
+  poll_seconds: 60
+  interval: 1h
+  bars: 200

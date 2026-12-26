@@ -1,0 +1,62 @@
+account:
+  starting_capital: 5000
+  leverage: 30
+  symbols:
+  - GBPUSD=X            # BLACKOUT M30 k=0.35 (London, OOS PF 1.37, $5 risk)
+  - EURAUD=X            # MTF 15m+1h (tight 0.8p spread, $5 risk)
+  - US500               # BLACKOUT M30 k=0.25 (NY, IS 1.20 / OOS 1.19, MaxL 5, $5 risk)
+  # GC=F paused in recovery mode: 0.01 min-lot forces $10-$15 SL (2x-3x survival risk)
+
+challenge:
+  fee: 9.0
+  profit_share: 0.8
+  firm: Funded Trader Markets - Instant Standard $5K (SANTA)
+  instrument: forex+indices+metals
+
+prop_rules:
+  profit_target_pct: 0.0        # Instant Standard: no target
+  daily_loss_pct: 3.0           # FTM Instant Standard: 3% max daily loss
+  max_drawdown_pct: 5.0         # FTM Instant Standard: 5% max drawdown
+  drawdown_trailing: false
+  max_daily_trades: 2
+  min_profitable_days: 5
+  max_consistency_day_pct: 15.0 # FTM Instant: 15% best-day consistency rule
+  max_open_positions: 2
+  max_risk_at_any_time_pct: 0.5
+
+strategy:
+  ema_fast: 20
+  ema_slow: 50
+  rsi_period: 14
+  atr_period: 14
+  atr_stop_mult: 2.0
+  take_profit_rr: 2.0
+  risk_per_trade_pct: 0.1       # ~$5 risk/trade survival mode (recovery from $4,873)
+  type: meanrev
+  rsi_oversold: 25
+  rsi_overbought: 75
+
+execution:
+  paper: false                  # LIVE MT5 execution on FTM-364065
+  slippage_bps: 10
+  poll_seconds: 1               # 1-second live tick & trailing-stop loop
+  interval: 15m                 # M15 primary + M5/H1 multi-timeframe from MT5
+  bars: 200
+  weekend_flat: true
+  news_blackout_min: 0          # do not block 15m of every hour
+  inactivity_days: 7
+  broker: metatrader5
+  mt5:
+    login: "364065"
+    password: "t)&65HB4O4"
+    server: "FundedTraderMarkets-Server"
+    account_number: "FTM-364065"
+    ea_addon: true
+    symbol_map:
+      "GBPUSD=X": "GBPUSD"
+      "EURUSD=X": "EURUSD"
+      "AUDUSD=X": "AUDUSD"
+      "EURAUD=X": "EURAUD"
+      "GC=F": "XAUUSD"
+      "NQ=F": "US100"
+      "US500": "US500"
